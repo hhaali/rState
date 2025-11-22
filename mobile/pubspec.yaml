@@ -1,0 +1,51 @@
+name: realstate
+description: RealState mobile app (Flutter)
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  dio: ^5.9.0
+  flutter_secure_storage: ^9.2.4
+  cached_network_image: ^3.4.1
+  shared_preferences: ^2.5.3
+  freezed_annotation: ^3.1.0
+  intl: ^0.20.2
+  url_launcher: ^6.3.2  
+  # (map image generated from OpenStreetMap tiles; no package required)
+  image_picker: ^0.8.7+5
+
+  # (Optional, future use)
+  go_router: ^16.2.0
+  riverpod: ^2.6.1
+  flutter_riverpod: ^2.6.1
+  json_annotation: ^4.9.0
+  cupertino_icons: ^1.0.8
+  flutter_lints: ^6.0.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.7.0
+  freezed: ^3.2.0
+  json_serializable: ^6.11.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  # Default icon (used for iOS and as fallback)
+  image_path: "assets/icon/rState_icon.png"
+  # Optional: provide a separate round icon image for Android launchers that
+  # prefer a round resource (e.g., older launchers that use ic_launcher_round).
+  # Create a circular PNG with transparent corners at this path and then run
+  # `flutter pub run flutter_launcher_icons:main` to regenerate icons.
+  image_path_android: "assets/icon/rState_icon_round.png"
+
+flutter:
+  uses-material-design: true
